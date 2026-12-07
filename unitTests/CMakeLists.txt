@@ -27,6 +27,7 @@ add_executable(
   test_jp2image_int.cpp
   test_IptcKey.cpp
   test_LangAltValueRead.cpp
+  test_metadata_write.cpp
   test_Photoshop.cpp
   test_pngimage.cpp
   test_safe_op.cpp

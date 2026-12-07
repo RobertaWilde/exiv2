@@ -10,6 +10,7 @@ test_sources = files(
   'test_ImageFactory.cpp',
   'test_IptcKey.cpp',
   'test_LangAltValueRead.cpp',
+  'test_metadata_write.cpp',
   'test_Photoshop.cpp',
   'test_TimeValue.cpp',
   'test_XmpKey.cpp',

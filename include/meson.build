@@ -19,6 +19,7 @@ headers = files(
   'exiv2/iptc.hpp',
   'exiv2/jp2image.hpp',
   'exiv2/jpgimage.hpp',
+  'exiv2/metadata_write.hpp',
   'exiv2/metadatum.hpp',
   'exiv2/mrwimage.hpp',
   'exiv2/orfimage.hpp',

@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid72158",
+  "B": "/home/dev/feedback/uid72158",
+  "sha": "1d2ed457ddc740e33e6cff4405a08a446ca5128d",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "Exiv2",
+    "repo": "exiv2",
+    "sha": "1d2ed457ddc740e33e6cff4405a08a446ca5128d"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "exiv2",
+    "cloneUrl": "https://github.com/RobertaWilde/exiv2.git"
+  },
+  "at": "2026-12-07T15:52:27.101Z"
+}

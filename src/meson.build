@@ -18,6 +18,7 @@ base_lib = files(
   'jp2image.cpp',
   'jpgimage.cpp',
   'metadatum.cpp',
+  'metadata_write.cpp',
   'mrwimage.cpp',
   'orfimage.cpp',
   'pgfimage.cpp',
